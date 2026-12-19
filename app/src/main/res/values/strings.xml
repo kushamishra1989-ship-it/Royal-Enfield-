@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Royal Crest</string>
+    <string name="play_money_disclaimer">Free-to-Play • Virtual Chips Only • No Real Money</string>
+    <string name="otp_demo_notice">On-device demo OTP verification (no SMS sent). Enter the code shown above.</string>
+    <string name="tab_games">Games</string>
+    <string name="tab_tournaments">Arena</string>
+    <string name="tab_rewards">Rewards</string>
+    <string name="tab_profile">Profile</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_app_emblem">Royal Crest emblem</string>
+    <string name="cd_player_avatar">Player avatar</string>
+    <string name="cd_chip_balance">Virtual chip balance</string>
+    <string name="cd_share_referral">Share referral code</string>
+    <string name="cd_cricket_banner">Aviator Cricket artwork</string>
+    <string name="cd_chicken_banner">Chicken Road artwork</string>
+    <string name="cd_cards_banner">Card tables artwork</string>
+    <string name="cd_hero_banner">Royal Crest lounge banner</string>
+</resources>

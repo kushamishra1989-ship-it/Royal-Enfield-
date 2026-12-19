@@ -1,0 +1,6 @@
+{
+  "name": "Royal Crest",
+  "description": "Free-to-play virtual chips social arcade featuring Aviator Cricket, Chicken Road, Blackjack, Video Poker, VIP tiers, daily missions, and local OTP sign-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
